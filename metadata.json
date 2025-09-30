@@ -1,0 +1,7 @@
+{
+  "name": "NJ Cinematic Universe AI Assistant",
+  "description": "An AI-powered voice assistant to help customers of NJ Cinematic Universe with inquiries about wedding photography packages, services, and booking consultations.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
